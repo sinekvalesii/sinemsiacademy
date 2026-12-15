@@ -1,9 +1,9 @@
 # Sinemsi Academy
 
-Banka işe alım sınavlarına hazırlık için masalsı, interaktif çalışma sitesi.
+Banka işe alım sınavlarına hazırlık için sinematik, interaktif çalışma sitesi.
 
 - Dört salon: Büyü Kulesi, Taht Kalesi, Zihin Konağı, Hazine Mağarası
 - Konu kartları, açıklamalı sorular, süreli denemeler, dikkat oyunu, mülakat provası
-- Tek dosya: `index.html`. İlerleme tarayıcıda saklanır.
+- Sayfa `index.html`, sahneler `img/` içinde. Görseller Blender ile 3B modellenip render edildi. İlerleme tarayıcıda saklanır.
 
-Yapan: M. Selçuk
+selcukyus
